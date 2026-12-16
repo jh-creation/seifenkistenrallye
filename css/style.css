@@ -210,6 +210,7 @@ a{color:inherit}
 .footer ul{list-style:none;padding:0;margin:0;display:grid;gap:6px}
 .footer a:not(.btn){color:var(--white);text-decoration-color:var(--yellow);text-underline-offset:4px;text-decoration-thickness:2px}
 .footer a:not(.btn):hover{color:var(--yellow)}
+.footer__ig{display:inline-flex;align-items:center;gap:8px}
 .footer__legal{margin:60px 0 0;padding-top:20px;border-top:1px solid rgba(255,255,255,.25);font-size:13px;opacity:.7}
 @media (max-width:760px){.footer__grid{grid-template-columns:1fr}}
 
