@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="de-CH">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>3. Horwer Seifenkistenrallye · 12. Juni 2027</title>
+<meta name="claude:search" content="Website für ein Seifenkistenrennen in Horw: Datum, Anmeldeformular, animierte Streckenkarte, Sponsoring-Pakete, Infos für Schulklassen und Fotoarchiv. Gelb, Rot und Schwarz mit Zielflaggen-Karos und Rennschrift.">
+<meta name="description" content="Die 3. Horwer Seifenkistenrallye der Egli-Zunft Horw am 12. Juni 2027. Jetzt anmelden: Kinder, Jugendliche, Erwachsene und Teams.">
+<meta property="og:title" content="3. Horwer Seifenkistenrallye · 12. Juni 2027">
+<meta property="og:description" content="Rein in die Kiste! Anmeldung für Kinder, Jugendliche, Erwachsene und Teams bis am 12. Mai 2027.">
+<meta property="og:image" content="img/logo.svg">
+<meta name="theme-color" content="#fdc300">
+<link rel="icon" href="img/logo.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/racing-sans-one-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="vendor/leaflet/leaflet.css">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="nav" id="top">
+  <a class="nav__brand" href="#top">Seifenkistenrallye Horw</a>
+  <button class="nav__toggle" aria-expanded="false" aria-controls="menu" aria-label="Menü">
+    <span></span><span></span><span></span>
+  </button>
+  <nav id="menu" class="nav__menu">
+    <a href="#about">Über uns</a>
+    <a href="#strecke">Strecke</a>
+    <a href="#sponsoring">Sponsoring</a>
+    <a href="#schulen">Schulklassen</a>
+    <a href="#archiv">Archiv</a>
+    <a class="btn btn--red" href="#anmeldung">Anmelden</a>
+  </nav>
+</header>
+
+<main>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero__flag" aria-hidden="true"></div>
+  <div class="hero__speed" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+  <div class="hero__inner">
+    <img class="hero__logo" src="img/logo.svg" alt="3. Horwer Seifenkistenrallye" width="900" height="617">
+    <div class="hero__info">
+      <p class="hero__date">Samstag, 12. Juni 2027</p>
+      <p class="hero__place">Felmismoosweg 1, Horw</p>
+      <div class="countdown" data-target="2027-06-12T09:00:00+02:00" aria-label="Countdown bis zum Renntag">
+        <div><b data-cd="d">–</b><span>Tage</span></div>
+        <div><b data-cd="h">–</b><span>Std</span></div>
+        <div><b data-cd="m">–</b><span>Min</span></div>
+        <div><b data-cd="s">–</b><span>Sek</span></div>
+      </div>
+      <div class="hero__cta">
+        <a class="btn btn--red btn--big" href="#anmeldung">Jetzt anmelden</a>
+        <a class="btn btn--ghost" href="#strecke">Strecke ansehen</a>
+      </div>
+      <p class="hero__note">Anmeldeschluss: 12. Mai 2027 · Kinder fahren gratis</p>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section class="section" id="about">
+  <div class="wrap about">
+    <div>
+      <h2 class="h2">Runter vom Sofa,<br><em>rein in die Kiste!</em></h2>
+      <p class="lead">Seit 2025 verwandelt der Verein Horwer Seifenkistenrallye die Strasse von der Längacher Kapelle hinunter zum Spycher am Felmismoosweg einmal im Jahr in eine Rennstrecke.</p>
+      <p>Mitmachen kann, wer eine Kiste hat oder eine baut: Kinder, Jugendliche, Erwachsene und ganze Teams. Gefahren wird auf Zeit, gewonnen wird in vier Kategorien, und Spass haben alle.</p>
+      <p>Für Zuschauerinnen und Zuschauer gibt es Platz entlang der Strecke und beim Spycher.</p>
+    </div>
+    <ul class="facts">
+      <li><b>12.6.</b><span>Renntag 2027</span></li>
+      <li><b>4</b><span>Kategorien</span></li>
+      <li><b>42&nbsp;m</b><span>Gefälle auf ~500&nbsp;m</span></li>
+      <li><b>0.–</b><span>für Kinder</span></li>
+    </ul>
+  </div>
+</section>
+
+<!-- ANMELDUNG -->
+<section class="section" id="anmeldung">
+  <div class="wrap">
+    <h2 class="h2">Anmeldung 2027</h2>
+    <p class="lead">Anmelden bis am <strong>12. Mai 2027</strong>. Du bekommst eine Bestätigung per Mail.</p>
+
+    <div class="cats">
+      <div class="cat"><h3>Kinder</h3><p>9–13 Jahre</p><b>gratis</b></div>
+      <div class="cat"><h3>Jugendliche</h3><p>14–17 Jahre</p><b>gratis</b></div>
+      <div class="cat"><h3>Erwachsene</h3><p>18–110 Jahre</p><b>CHF 20.–</b></div>
+      <div class="cat"><h3>Team</h3><p>ab 2 Personen</p><b>CHF 20.–</b></div>
+    </div>
+
+    <div class="rules">
+      <h3>Kistenvorgaben</h3>
+      <ul>
+        <li>max. 1.20 m breit, 2.50 m lang, 1.80 m hoch</li>
+        <li>Helm ist Pflicht</li>
+        <li>funktionierende Bremsen sind Pflicht</li>
+      </ul>
+    </div>
+
+    <form class="form" id="form" action="anmeldung.php" method="post" novalidate>
+      <fieldset>
+        <legend>Kategorie</legend>
+        <div class="radios">
+          <label><input type="radio" name="kategorie" value="Kinder" required> Kinder</label>
+          <label><input type="radio" name="kategorie" value="Jugendliche"> Jugendliche</label>
+          <label><input type="radio" name="kategorie" value="Erwachsene"> Erwachsene</label>
+          <label><input type="radio" name="kategorie" value="Team"> Team</label>
+        </div>
+      </fieldset>
+
+      <div class="grid2">
+        <label>Vorname*<input name="vorname" required autocomplete="given-name"></label>
+        <label>Name*<input name="name" required autocomplete="family-name"></label>
+        <label>Jahrgang*<input name="jahrgang" required inputmode="numeric" pattern="(19|20)[0-9]{2}" placeholder="z.B. 2015"></label>
+        <label>Kisten- oder Teamname*<input name="kistenname" required></label>
+        <label>E-Mail*<input type="email" name="email" required autocomplete="email"></label>
+        <label>Telefon<input type="tel" name="telefon" autocomplete="tel"></label>
+      </div>
+
+      <label class="only-team" hidden>Weitere Teammitglieder (Vorname, Name)<textarea name="team" rows="3"></textarea></label>
+      <label class="only-minor" hidden>Name der erziehungsberechtigten Person*<input name="erziehungsberechtigt"></label>
+      <label>Bemerkungen<textarea name="bemerkungen" rows="3"></textarea></label>
+
+      <label class="check"><input type="checkbox" name="reglement" value="ja" required> Ich habe die Kistenvorgaben gelesen und halte mich daran (Helm und Bremsen sind Pflicht).*</label>
+      <label class="check"><input type="checkbox" name="fotos" value="ja" required> Ich bin einverstanden, dass Foto- und Videoaufnahmen der Rallye unentgeltlich für die Öffentlichkeitsarbeit verwendet werden. Bei Minderjährigen bestätigt dies die erziehungsberechtigte Person.*</label>
+
+      <div class="hp" aria-hidden="true"><label>Website<input name="website" tabindex="-1" autocomplete="off"></label></div>
+
+      <button class="btn btn--red btn--big" type="submit">Anmeldung absenden</button>
+      <p class="form__msg" role="status" aria-live="polite"></p>
+    </form>
+  </div>
+</section>
+
+<!-- STRECKE -->
+<section class="section section--dark" id="strecke">
+  <div class="wrap">
+    <h2 class="h2">Die Strecke</h2>
+    <p class="lead">Von der Längacher Kapelle über Roggernstrasse und Felmismoosweg hinunter zum Spycher. Scroll hin, und die Kiste fährt los.</p>
+  </div>
+  <div class="map-wrap">
+    <div id="map" role="region" aria-label="Interaktive Karte der Rennstrecke"></div>
+    <aside class="map-panel">
+      <div class="map-stats"><div class="map-stat"><b>~500&nbsp;m</b><span>Strecke</span></div><div class="map-stat"><b>42&nbsp;m</b><span>Gefälle</span></div></div>
+      <ol class="map-legend">
+        <li><span class="dot dot--start"></span>Start · Längacher Kapelle</li>
+        <li><span class="dot dot--ziel"></span>Ziel · Spycher, Felmismoosweg 1</li>
+      </ol>
+      <div class="map-btns">
+        <button class="btn btn--yellow" id="replay">Nochmals fahren</button>
+        <button class="btn btn--ghost-light" id="layer">Luftbild</button>
+      </div>
+    </aside>
+  </div>
+</section>
+
+<!-- SPONSORING -->
+<section class="section" id="sponsoring">
+  <div class="wrap">
+    <h2 class="h2">Sponsoring</h2>
+    <p class="lead">Ohne Sponsoren keine Rallye. Mit eurem Beitrag macht ihr einen Tag voller Tempo, Bastelstolz und Familienfest in Horw möglich und zeigt euch einem Publikum aus der ganzen Region.</p>
+    <div class="tiers">
+      <article class="tier tier--main">
+        <h3>Hauptsponsor</h3><p class="price">CHF 1000.–</p>
+        <ul><li>Grosses Logo oben auf der Webseite</li><li>Banner am Start oder im Ziel</li><li>Nennung durch den Speaker</li><li>Social-Media-Post</li></ul>
+      </article>
+      <article class="tier tier--gold">
+        <h3>Gold</h3><p class="price">CHF 600.–</p>
+        <ul><li>Grosses Logo im Sponsoringbereich</li><li>Banner an der Strecke</li><li>Nennung durch den Speaker</li></ul>
+      </article>
+      <article class="tier tier--silver">
+        <h3>Silber</h3><p class="price">CHF 400.–</p>
+        <ul><li>Mittleres Logo im Sponsoringbereich</li><li>Nennung durch den Speaker</li></ul>
+      </article>
+      <article class="tier tier--bronze">
+        <h3>Bronze</h3><p class="price">CHF 200.–</p>
+        <ul><li>Kleines Logo im Sponsoringbereich</li></ul>
+      </article>
+    </div>
+    <p class="center"><a class="btn btn--red" href="mailto:info@seifenkistenrallye.ch?subject=Sponsoring%20Seifenkistenrallye%202027">Sponsor werden</a></p>
+
+    <h3 class="h3 center">Unsere Sponsoren 2027</h3>
+    <div class="logos">
+      <div class="logo-ph">Ihr Logo</div><div class="logo-ph">Ihr Logo</div><div class="logo-ph">Ihr Logo</div><div class="logo-ph">Ihr Logo</div>
+    </div>
+  </div>
+</section>
+
+<!-- SCHULEN -->
+<section class="section section--red" id="schulen">
+  <div class="wrap schools">
+    <div>
+      <h2 class="h2">Für Schulklassen</h2>
+      <p class="lead">Gemeinsam eine Seifenkiste planen, bauen und am Renntag ins Ziel bringen: Werken, Physik und Teamarbeit in einem Projekt.</p>
+    </div>
+    <ul class="ticks">
+      <li>Ideal für die 4. bis 9. Klasse, als Projektwoche oder im Werkunterricht</li>
+      <li>Kistenvorgaben siehe Anmeldung</li>
+      <li>Fragen zu Material oder Bau? Das OK hilft gerne.</li>
+    </ul>
+    <p><a class="btn btn--yellow" href="mailto:info@seifenkistenrallye.ch?subject=Schulklasse%20an%20der%20Seifenkistenrallye">Kontakt für Schulen</a></p>
+  </div>
+</section>
+
+<!-- ARCHIV -->
+<section class="section" id="archiv">
+  <div class="wrap">
+    <h2 class="h2">Archiv</h2>
+    <div class="tabs" role="tablist">
+      <button role="tab" aria-selected="true" data-year="2026">2026</button>
+      <button role="tab" aria-selected="false" data-year="2025">2025</button>
+    </div>
+
+    <div class="year" data-panel="2026">
+      <p class="lead">2. Horwer Seifenkistenrallye</p>
+      <div class="gallery" data-gallery="2026"></div>
+      <div class="albums">
+        <a href="https://xq628vqiavs3ksxxl2yayera73ave8t.de8.quickconnect.to/mo/sharing/XZDGcTOFo" target="_blank" rel="noopener">Staff Briefing</a>
+        <a href="https://xq628vqiavs3ksxxl2yayera73ave8t.de8.quickconnect.to/mo/sharing/OdfMBkYLd" target="_blank" rel="noopener">Besucherzonen</a>
+        <a href="https://xq628vqiavs3ksxxl2yayera73ave8t.de8.quickconnect.to/mo/sharing/fPX2mVidz" target="_blank" rel="noopener">Startplatz</a>
+        <a href="https://xq628vqiavs3ksxxl2yayera73ave8t.de8.quickconnect.to/mo/sharing/LfyPCj6YI" target="_blank" rel="noopener">Kategorie Kinder</a>
+        <a href="https://xq628vqiavs3ksxxl2yayera73ave8t.de8.quickconnect.to/mo/sharing/NAljKdCIp" target="_blank" rel="noopener">Erwachsene &amp; Teams</a>
+      </div>
+    </div>
+
+    <div class="year" data-panel="2025" hidden>
+      <p class="lead">1. Horwer Seifenkistenrallye</p>
+      <div class="gallery" data-gallery="2025"></div>
+      <div class="albums">
+        <a href="https://xq628vqiavs3ksxxl2yayera73ave8t.quickconnect.to/mo/sharing/7HJ6lpGOP" target="_blank" rel="noopener">Ganzes Album 2025</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <p class="footer__big">Wir sehen uns<br>am Start!</p>
+    <div class="footer__grid">
+      <div>
+        <h3>Verein Horwer Seifenkistenrallye</h3>
+        <p><a href="mailto:info@seifenkistenrallye.ch">info@seifenkistenrallye.ch</a></p>
+        <a class="btn btn--yellow" href="#anmeldung">Jetzt anmelden</a>
+      </div>
+      <div>
+        <h3>Links</h3>
+        <ul>
+          <li><a href="#strecke">Strecke</a></li>
+          <li><a href="#sponsoring">Sponsoring</a></li>
+          <li><a href="#archiv">Fotoarchiv</a></li>
+          <li><a href="https://www.eglizunft.ch" target="_blank" rel="noopener">Egli-Zunft Horw ↗</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="footer__legal">© 2027 Verein Horwer Seifenkistenrallye</p>
+  </div>
+</footer>
+
+<dialog class="lightbox" id="lightbox"><img alt=""><button aria-label="Schliessen">×</button></dialog>
+
+<script src="vendor/leaflet/leaflet.js"></script>
+<script src="js/route.js"></script>
+<script src="js/gallery.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

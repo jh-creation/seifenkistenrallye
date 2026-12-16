@@ -1,0 +1,17 @@
+Seifenkistenrallye – Webseite
+=============================
+
+Aufschalten auf Infomaniak
+1. Alle Dateien dieses Ordners per FTP/SFTP (oder Infomaniak-Dateimanager) in das Web-Verzeichnis
+   der Domain seifenkistenrallye.ch hochladen (meist /web oder /sites/seifenkistenrallye.ch).
+2. In config.php eintragen:
+   - MAIL_TO: Adresse, die die Anmeldungen erhält (zum Testen die eigene)
+   - MAIL_FROM: eine Adresse auf der Domain (z.B. anmeldung@seifenkistenrallye.ch)
+   - ADMIN_PASSWORD: eigenes Passwort für die Anmeldeliste
+3. Der Ordner data/ muss für PHP beschreibbar sein (ist bei Infomaniak Standard).
+4. Anmeldeliste ansehen und als Excel-Datei (CSV) herunterladen: https://www.seifenkistenrallye.ch/admin/
+
+Anpassen
+- Strecke: js/route.js (Koordinaten der Strecke und der Punkte)
+- Fotos: js/gallery.js und Ordner img/archiv/<Jahr>/ und img/archiv/<Jahr>/thumb/
+- Sponsorenlogos: Abschnitt "Unsere Sponsoren 2027" in index.html
