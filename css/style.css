@@ -227,3 +227,17 @@ a{color:inherit}
   .section{padding:70px 0}
 }
 @media (max-width:760px){.logos{grid-template-columns:1fr 1fr}}
+
+/* legal pages */
+.nav__menu--static{display:flex!important;position:static!important;background:none!important;box-shadow:none!important;padding:0!important}
+.legal{padding-top:130px}
+.legal__wrap{max-width:760px}
+.legal h2{font:400 22px/1.2 var(--head);margin:36px 0 10px}
+.legal p{margin:0 0 12px;line-height:1.6}
+.legal a{color:var(--black);text-decoration-color:var(--red);text-underline-offset:3px}
+.legal__date{margin-top:36px!important;font-size:14px}
+mark.todo{background:var(--red);color:var(--white);padding:0 5px;border-radius:4px}
+.footer--small{padding:40px 0 24px}
+.footer__legal a{color:var(--white)}
+.form__privacy{font-size:14px;margin:8px 0 0}
+.form__privacy a{color:var(--black);text-decoration-color:var(--red)}
