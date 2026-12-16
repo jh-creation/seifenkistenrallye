@@ -241,3 +241,5 @@ mark.todo{background:var(--red);color:var(--white);padding:0 5px;border-radius:4
 .footer__legal a{color:var(--white)}
 .form__privacy{font-size:14px;margin:8px 0 0}
 .form__privacy a{color:var(--black);text-decoration-color:var(--red)}
+
+.hero__h1{margin:0;line-height:0}
